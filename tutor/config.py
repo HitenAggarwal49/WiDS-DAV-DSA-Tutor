@@ -22,9 +22,9 @@ OUTPUT_DIR = ROOT / "outputs"
 BENCHMARK_DIR = ROOT / "benchmark"
 
 # LLM provider: any OpenAI-compatible endpoint (Groq, Gemini, Ollama, OpenAI, ...)
-LLM_BASE_URL = os.getenv("LLM_BASE_URL", "https://api.groq.com/openai/v1")
+LLM_BASE_URL = os.getenv("LLM_BASE_URL", "https://generativelanguage.googleapis.com/v1beta/openai/")
 LLM_API_KEY = os.getenv("LLM_API_KEY", "")
-LLM_MODEL = os.getenv("LLM_MODEL", "")
+LLM_MODEL = os.getenv("LLM_MODEL", "gemini-3.8-flash")
 
 # Embedding model (runs locally via sentence-transformers)
 EMBED_MODEL = os.getenv("EMBED_MODEL", "sentence-transformers/all-MiniLM-L6-v2")
